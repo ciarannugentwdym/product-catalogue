@@ -39,4 +39,6 @@ GitHub Actions runs the same tests on every push.
 
 ## Use of AI
 
-TODO (Ciaran): say what Claude wrote, what you changed and added, and how you checked it.
+I built this with Claude, which wrote the code and tests in the `catalog` app and the GitHub Actions workflow.
+
+I directed the work. I asked for automated tests on every push, and for a review of what could go wrong, which led to the search length limit, the check for negative prices and multi-word search. I set up and ran the project, and worked through each file so I can explain how it works.
